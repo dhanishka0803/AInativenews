@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #0A0E1A;
+  color: #F9FAFB;
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0A0E1A; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 2px; }
+
+.ticker-wrap {
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ticker-move {
+  display: inline-block;
+  animation: ticker 30s linear infinite;
+}
+@keyframes ticker {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
+
+.glass {
+  background: rgba(17, 24, 39, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(31, 41, 55, 0.8);
+}
+
+.impact-positive { @apply bg-emerald-900/30 text-emerald-400 border border-emerald-800; }
+.impact-negative { @apply bg-red-900/30 text-red-400 border border-red-800; }
+.impact-neutral { @apply bg-yellow-900/30 text-yellow-400 border border-yellow-800; }
+
+.nav-item {
+  @apply flex items-center gap-3 px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800/60 transition-all cursor-pointer text-sm font-medium;
+}
+.nav-item.active {
+  @apply text-white bg-gray-800/80 border-l-2 border-red-500;
+}
+
+.card {
+  @apply bg-gray-900 border border-gray-800 rounded-xl p-5 hover:border-gray-700 transition-all;
+}
+
+.btn-primary {
+  @apply bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all;
+}
+.btn-secondary {
+  @apply bg-gray-800 hover:bg-gray-700 text-gray-300 px-4 py-2 rounded-lg text-sm font-medium transition-all border border-gray-700;
+}
+
+.insight-box {
+  @apply bg-gray-800/50 border border-gray-700 rounded-lg p-4;
+}
+
+.tag {
+  @apply text-xs px-2 py-1 rounded-full font-medium;
+}

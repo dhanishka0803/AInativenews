@@ -1,0 +1,322 @@
+[
+  {
+    "id": "1",
+    "title": "RBI Holds Repo Rate at 6.5% Amid Inflation Concerns",
+    "category": "economy",
+    "tags": ["rbi", "interest-rates", "inflation", "banking"],
+    "userTypes": ["investor", "professional", "student"],
+    "date": "2025-01-15",
+    "impact": "neutral",
+    "sector": "Banking & Finance",
+    "summary": "The Reserve Bank of India's Monetary Policy Committee unanimously decided to keep the repo rate unchanged at 6.5% for the sixth consecutive time, citing persistent food inflation and global uncertainty.",
+    "body": "The RBI MPC in its latest meeting voted 6-0 to maintain the repo rate at 6.5%. Governor Shaktikanta Das emphasized that while core inflation has moderated, food prices remain elevated. The central bank revised its GDP growth forecast to 7% for FY25 while keeping the inflation target at 4.5%.",
+    "keyPlayers": ["RBI", "Shaktikanta Das", "MPC", "Government of India"],
+    "timeline": [
+      { "date": "Apr 2023", "event": "RBI pauses rate hike cycle at 6.5%" },
+      { "date": "Jun 2023", "event": "Second consecutive hold" },
+      { "date": "Oct 2023", "event": "MPC maintains stance amid global volatility" },
+      { "date": "Jan 2025", "event": "Sixth consecutive hold, GDP revised to 7%" }
+    ],
+    "sentiment": "neutral",
+    "aiInsights": {
+      "simplifiedHeadline": "India's Central Bank Keeps Borrowing Costs Steady",
+      "whatDoesThisMean": "The RBI is choosing stability over stimulus. By not cutting rates, they're signaling that inflation is still a concern, even though the economy is growing well.",
+      "whoIsAffected": "Home loan borrowers won't see EMI relief. Banks maintain current lending rates. Fixed deposit investors continue earning current returns.",
+      "shouldICare": "Yes — if you have a home loan or are planning to take one, rates stay high. If you're saving in FDs, your returns remain stable.",
+      "whatToWatchNext": "Watch for food inflation data in February. A drop below 4% could trigger a rate cut in April 2025.",
+      "impactAnalysis": {
+        "individuals": "No change in home loan EMIs. Savings rates remain attractive at 7-8%.",
+        "businesses": "Corporate borrowing costs stay elevated. Working capital loans remain expensive.",
+        "economy": "Signals RBI prioritizes inflation control over growth stimulus.",
+        "market": "Nifty Bank index likely to remain range-bound. Bond yields stable."
+      },
+      "keyTakeaways": [
+        "Repo rate unchanged at 6.5% for 6th time",
+        "GDP growth forecast: 7% for FY25",
+        "Food inflation remains the primary concern",
+        "Rate cut possible in Q1 FY26 if inflation cools"
+      ],
+      "contrarian": "Some economists argue the RBI is being overly cautious — with core inflation at 3.8%, a 25bps cut could have boosted consumption without significant inflation risk."
+    }
+  },
+  {
+    "id": "2",
+    "title": "Zepto Raises $350M at $5B Valuation, Eyes IPO in 2026",
+    "category": "startup",
+    "tags": ["zepto", "quick-commerce", "funding", "ipo", "startup"],
+    "userTypes": ["investor", "founder", "student"],
+    "date": "2025-01-14",
+    "impact": "positive",
+    "sector": "Quick Commerce",
+    "summary": "Quick commerce startup Zepto has raised $350 million in a new funding round, valuing the company at $5 billion. The company plans to use funds for dark store expansion and is targeting an IPO by 2026.",
+    "body": "Zepto, founded by Aadit Palicha and Kaivalya Vohra, has secured $350M led by General Catalyst with participation from StepStone Group. The 10-minute grocery delivery startup now operates 700+ dark stores across 25 cities. Revenue grew 140% YoY to Rs 4,454 crore in FY24.",
+    "keyPlayers": ["Zepto", "Aadit Palicha", "Kaivalya Vohra", "General Catalyst", "Blinkit", "Swiggy Instamart"],
+    "timeline": [
+      { "date": "2021", "event": "Zepto founded, pivots to 10-min delivery" },
+      { "date": "2022", "event": "Raises $200M, reaches unicorn status" },
+      { "date": "2024", "event": "Revenue hits Rs 4,454 crore, 700+ dark stores" },
+      { "date": "Jan 2025", "event": "$350M raise at $5B valuation, IPO planned 2026" }
+    ],
+    "sentiment": "positive",
+    "aiInsights": {
+      "simplifiedHeadline": "Zepto Becomes India's Newest $5 Billion Startup",
+      "whatDoesThisMean": "Zepto's massive funding shows investors still believe in India's quick commerce boom despite global funding slowdown. The IPO plan signals the company is maturing fast.",
+      "whoIsAffected": "Competitors Blinkit and Swiggy Instamart face intensified competition. Kirana stores in urban areas face continued pressure. Consumers benefit from better service.",
+      "shouldICare": "If you're an investor, watch Zepto's IPO — it could be 2026's biggest listing. If you're a founder, this validates the quick commerce model in India.",
+      "whatToWatchNext": "Zepto's path to profitability before IPO. Blinkit's response strategy. SEBI's stance on new-age tech IPOs.",
+      "impactAnalysis": {
+        "individuals": "Better grocery delivery options. Potential investment opportunity via IPO.",
+        "businesses": "Pressure on traditional retail and kirana stores. Supply chain partners benefit.",
+        "economy": "Creates thousands of gig economy jobs. Boosts cold chain infrastructure.",
+        "market": "Positive signal for Indian startup ecosystem. May lift Zomato stock (Blinkit parent)."
+      },
+      "keyTakeaways": [
+        "Zepto valued at $5 billion after $350M raise",
+        "700+ dark stores, 25 cities",
+        "140% revenue growth YoY",
+        "IPO targeted for 2026"
+      ],
+      "contrarian": "Critics question unit economics — Zepto's losses widened to Rs 1,248 crore in FY24. The IPO rush may be driven by investor exit pressure rather than genuine profitability readiness."
+    }
+  },
+  {
+    "id": "3",
+    "title": "Sensex Crosses 80,000 Mark as FII Inflows Surge",
+    "category": "markets",
+    "tags": ["sensex", "nifty", "fii", "stock-market", "equity"],
+    "userTypes": ["investor", "professional"],
+    "date": "2025-01-13",
+    "impact": "positive",
+    "sector": "Capital Markets",
+    "summary": "BSE Sensex breached the 80,000 milestone for the first time as Foreign Institutional Investors pumped Rs 15,000 crore into Indian equities in a single week, driven by strong Q3 earnings expectations.",
+    "body": "The benchmark Sensex closed at 80,182 points, gaining 1.2% in a single session. FIIs turned net buyers after three months of selling, investing Rs 15,234 crore. IT, banking, and auto sectors led the rally. Analysts attribute the surge to positive global cues and India's strong macro fundamentals.",
+    "keyPlayers": ["BSE", "NSE", "FII", "SEBI", "Reliance Industries", "HDFC Bank", "TCS"],
+    "timeline": [
+      { "date": "Jan 2024", "event": "Sensex at 72,000" },
+      { "date": "Jun 2024", "event": "Crosses 75,000 post-election results" },
+      { "date": "Sep 2024", "event": "Correction to 71,000 on FII selling" },
+      { "date": "Jan 2025", "event": "Historic 80,000 milestone breached" }
+    ],
+    "sentiment": "positive",
+    "aiInsights": {
+      "simplifiedHeadline": "Indian Stock Market Hits Historic High of 80,000",
+      "whatDoesThisMean": "Foreign investors are back, betting big on India's growth story. The 80K milestone is psychological — it signals global confidence in India's economy.",
+      "whoIsAffected": "Equity mutual fund investors see portfolio gains. New investors may face FOMO. Debt investors may reconsider allocation.",
+      "shouldICare": "Yes — if you have equity investments, your portfolio is up. But be cautious: markets at all-time highs can be volatile. Don't make panic buys.",
+      "whatToWatchNext": "Q3 FY25 earnings season. US Fed rate decision. India's Union Budget 2025.",
+      "impactAnalysis": {
+        "individuals": "Mutual fund NAVs rise. Retirement portfolios gain value.",
+        "businesses": "Easier to raise capital via QIPs and IPOs. Improved business sentiment.",
+        "economy": "Wealth effect boosts consumption. Stronger rupee possible.",
+        "market": "Resistance at 80,500. Watch for profit-booking. Mid-cap rally likely to follow."
+      },
+      "keyTakeaways": [
+        "Sensex crosses 80,000 for first time",
+        "FIIs invest Rs 15,234 crore in one week",
+        "IT, banking, auto sectors lead rally",
+        "Strong Q3 earnings expected"
+      ],
+      "contrarian": "Market veterans warn of overvaluation — India's P/E ratio at 24x is above historical average of 20x. The rally may be driven by liquidity, not fundamentals."
+    }
+  },
+  {
+    "id": "4",
+    "title": "India's GDP Growth Slows to 6.4% in Q2 FY25",
+    "category": "economy",
+    "tags": ["gdp", "growth", "economy", "india", "slowdown"],
+    "userTypes": ["investor", "student", "professional"],
+    "date": "2025-01-12",
+    "impact": "negative",
+    "sector": "Macroeconomics",
+    "summary": "India's GDP growth decelerated to 6.4% in Q2 FY25, down from 8.2% in the same period last year, primarily due to weak manufacturing output and sluggish urban consumption.",
+    "body": "The National Statistical Office data shows GDP growth at 6.4% for July-September 2024, missing the 6.8% estimate. Manufacturing sector grew only 2.2% vs 14.3% last year. Private consumption, which accounts for 60% of GDP, grew at 6% — the slowest in 7 quarters.",
+    "keyPlayers": ["NSO", "Finance Ministry", "NITI Aayog", "RBI"],
+    "timeline": [
+      { "date": "Q2 FY24", "event": "GDP at 8.2% — strong post-COVID recovery" },
+      { "date": "Q4 FY24", "event": "Growth moderates to 7.8%" },
+      { "date": "Q1 FY25", "event": "Slips to 6.7%" },
+      { "date": "Q2 FY25", "event": "Further decline to 6.4%" }
+    ],
+    "sentiment": "negative",
+    "aiInsights": {
+      "simplifiedHeadline": "India's Economy Growing Slower Than Expected",
+      "whatDoesThisMean": "India is still growing faster than most countries, but the slowdown trend is concerning. Manufacturing weakness and urban spending slowdown are red flags.",
+      "whoIsAffected": "Job seekers face tougher market. Manufacturers see lower demand. Government tax revenues may fall short.",
+      "shouldICare": "Yes — slower growth means fewer jobs, lower salary hikes, and potentially higher taxes to fund government spending.",
+      "whatToWatchNext": "Q3 FY25 GDP data in February. Union Budget spending plans. RBI's response to growth slowdown.",
+      "impactAnalysis": {
+        "individuals": "Slower job creation. Possible moderation in salary growth.",
+        "businesses": "Lower consumer demand. Inventory buildup risk.",
+        "economy": "May pressure government to increase spending in Budget 2025.",
+        "market": "Negative for cyclical stocks. Defensive sectors may outperform."
+      },
+      "keyTakeaways": [
+        "GDP at 6.4%, below 6.8% estimate",
+        "Manufacturing grew only 2.2%",
+        "Private consumption at 7-quarter low",
+        "Full year growth may miss 7% target"
+      ],
+      "contrarian": "6.4% growth would be the envy of most G20 nations. India remains the fastest-growing major economy. The slowdown narrative may be overstated."
+    }
+  },
+  {
+    "id": "5",
+    "title": "Tata Motors EV Sales Cross 1 Lakh Units in FY25",
+    "category": "business",
+    "tags": ["tata-motors", "ev", "electric-vehicles", "auto", "sustainability"],
+    "userTypes": ["investor", "professional", "student"],
+    "date": "2025-01-11",
+    "impact": "positive",
+    "sector": "Automotive",
+    "summary": "Tata Motors has sold over 1 lakh electric vehicles in FY25, capturing 62% of India's EV market. The Nexon EV and Punch EV lead sales, with the company planning 10 new EV models by 2026.",
+    "body": "Tata Motors' EV division reported cumulative sales of 1,02,345 units in FY25 (April-December), a 78% jump YoY. The Nexon EV remains the bestseller with 45,000 units. Tata has invested Rs 15,000 crore in EV infrastructure and plans to launch the Harrier EV and Sierra EV in 2025.",
+    "keyPlayers": ["Tata Motors", "N Chandrasekaran", "Maruti Suzuki", "Hyundai", "MG Motor"],
+    "timeline": [
+      { "date": "2021", "event": "Tata launches Nexon EV, enters EV market" },
+      { "date": "2023", "event": "Crosses 50,000 cumulative EV sales" },
+      { "date": "2024", "event": "Punch EV launched, market share hits 60%" },
+      { "date": "Jan 2025", "event": "1 lakh EV sales milestone in single fiscal year" }
+    ],
+    "sentiment": "positive",
+    "aiInsights": {
+      "simplifiedHeadline": "Tata Motors Sells 1 Lakh Electric Cars in One Year",
+      "whatDoesThisMean": "India's EV revolution is real and accelerating. Tata's dominance shows Indian consumers are ready for EVs when the right product and price point exist.",
+      "whoIsAffected": "Petrol car buyers now have strong domestic EV alternatives. Charging infrastructure companies benefit. Oil companies face long-term demand risk.",
+      "shouldICare": "If you're buying a car, EVs are now a serious option. If you're investing, Tata Motors' EV growth is a strong long-term story.",
+      "whatToWatchNext": "Maruti's EV launch in 2025. Government FAME III subsidy announcement. Battery cost trajectory.",
+      "impactAnalysis": {
+        "individuals": "Lower running costs for EV owners. More model choices available.",
+        "businesses": "Fleet operators can reduce fuel costs significantly.",
+        "economy": "Reduces oil import bill. Boosts domestic battery manufacturing.",
+        "market": "Positive for Tata Motors stock. Negative for traditional auto ancillaries."
+      },
+      "keyTakeaways": [
+        "1 lakh EV sales in FY25 — 78% growth",
+        "62% market share in India EV segment",
+        "10 new EV models planned by 2026",
+        "Rs 15,000 crore invested in EV infrastructure"
+      ],
+      "contrarian": "Charging infrastructure remains inadequate outside metros. Range anxiety and high upfront cost still limit mass adoption beyond urban India."
+    }
+  },
+  {
+    "id": "6",
+    "title": "SEBI Tightens F&O Rules: Weekly Expiry Contracts Reduced",
+    "category": "markets",
+    "tags": ["sebi", "fno", "derivatives", "regulation", "retail-investors"],
+    "userTypes": ["investor", "professional"],
+    "date": "2025-01-10",
+    "impact": "neutral",
+    "sector": "Capital Markets",
+    "summary": "SEBI has announced new regulations for Futures & Options trading, reducing weekly expiry contracts and increasing minimum contract sizes to protect retail investors from speculative losses.",
+    "body": "SEBI's new F&O framework limits weekly expiries to one per exchange (Nifty for NSE, Sensex for BSE). Minimum contract value raised from Rs 5 lakh to Rs 15 lakh. The regulator cited data showing 93% of retail F&O traders lose money. New rules effective from April 2025.",
+    "keyPlayers": ["SEBI", "Madhabi Puri Buch", "NSE", "BSE", "Zerodha", "Angel One"],
+    "timeline": [
+      { "date": "2019", "event": "Weekly F&O expiries introduced" },
+      { "date": "2023", "event": "Retail F&O participation surges 300%" },
+      { "date": "2024", "event": "SEBI study: 93% retail traders lose money" },
+      { "date": "Jan 2025", "event": "New F&O rules announced, effective April 2025" }
+    ],
+    "sentiment": "neutral",
+    "aiInsights": {
+      "simplifiedHeadline": "SEBI Makes Stock Market Derivatives Harder to Trade",
+      "whatDoesThisMean": "SEBI is trying to protect small investors from gambling-like F&O trading. The new rules will reduce speculative activity but may hurt discount brokers' revenues.",
+      "whoIsAffected": "Retail F&O traders face higher barriers. Discount brokers like Zerodha lose revenue. Institutional traders benefit from less noise.",
+      "shouldICare": "If you trade F&O, your costs go up and options reduce. If you're a long-term investor, this is good — less speculation means more stable markets.",
+      "whatToWatchNext": "Zerodha and Angel One Q1 FY26 earnings. Retail participation data post-April 2025. SEBI's next regulatory move.",
+      "impactAnalysis": {
+        "individuals": "Retail traders face higher capital requirements. Protects inexperienced investors.",
+        "businesses": "Discount brokers face 20-30% revenue hit. Traditional brokers less affected.",
+        "economy": "Reduces speculative capital in markets. May improve market quality.",
+        "market": "Short-term volatility in broker stocks. Long-term positive for market stability."
+      },
+      "keyTakeaways": [
+        "Weekly expiries reduced to 1 per exchange",
+        "Minimum contract size: Rs 5L → Rs 15L",
+        "93% retail F&O traders lose money",
+        "Effective April 2025"
+      ],
+      "contrarian": "Critics argue SEBI is being paternalistic. F&O markets provide liquidity and price discovery. Restricting retail participation may reduce market efficiency."
+    }
+  },
+  {
+    "id": "7",
+    "title": "OpenAI Partners with Reliance Jio for India AI Expansion",
+    "category": "technology",
+    "tags": ["openai", "reliance", "jio", "ai", "partnership", "india"],
+    "userTypes": ["investor", "founder", "student", "professional"],
+    "date": "2025-01-09",
+    "impact": "positive",
+    "sector": "Technology & AI",
+    "summary": "OpenAI has signed a strategic partnership with Reliance Jio to bring AI tools to 450 million Jio users, including ChatGPT integration in JioPhone and enterprise AI solutions for Indian businesses.",
+    "body": "The partnership will see OpenAI's models integrated into Jio's telecom and digital ecosystem. ChatGPT will be available in 12 Indian languages. Reliance will invest $1 billion in AI infrastructure. The deal positions India as a key market for OpenAI's global expansion beyond the US.",
+    "keyPlayers": ["OpenAI", "Sam Altman", "Reliance Jio", "Mukesh Ambani", "Microsoft", "Google"],
+    "timeline": [
+      { "date": "2023", "event": "Sam Altman visits India, meets PM Modi" },
+      { "date": "2024", "event": "Reliance announces AI investment plans" },
+      { "date": "Dec 2024", "event": "Partnership negotiations confirmed" },
+      { "date": "Jan 2025", "event": "Official partnership announced, $1B investment" }
+    ],
+    "sentiment": "positive",
+    "aiInsights": {
+      "simplifiedHeadline": "ChatGPT Coming to 450 Million Jio Users in Indian Languages",
+      "whatDoesThisMean": "This is India's biggest AI moment. Jio's distribution + OpenAI's technology could democratize AI access for hundreds of millions of Indians who've never used AI tools.",
+      "whoIsAffected": "Indian AI startups face massive competition. Jio users get powerful AI tools. Indian language content creators benefit. Google and Microsoft face stronger competition.",
+      "shouldICare": "Absolutely — this will change how Indians access information, do business, and learn. AI in your language, on your phone, is a game-changer.",
+      "whatToWatchNext": "Jio's AI product launches in Q2 2025. Indian AI startup funding trends. Government's AI policy response.",
+      "impactAnalysis": {
+        "individuals": "AI tools in regional languages. Better customer service. Educational access.",
+        "businesses": "Enterprise AI solutions at scale. Competitive pressure on IT services.",
+        "economy": "Could add $500B to India's GDP by 2030 per estimates.",
+        "market": "Positive for Reliance Industries stock. Negative for Indian AI startups."
+      },
+      "keyTakeaways": [
+        "ChatGPT in 12 Indian languages via Jio",
+        "450 million potential users",
+        "Reliance invests $1 billion in AI infrastructure",
+        "Targets enterprise and consumer segments"
+      ],
+      "contrarian": "Data privacy concerns are significant — 450M users' data flowing through OpenAI's systems raises sovereignty questions. India's data protection law may complicate implementation."
+    }
+  },
+  {
+    "id": "8",
+    "title": "Union Budget 2025: Infrastructure Spend to Hit Rs 11 Lakh Crore",
+    "category": "economy",
+    "tags": ["budget", "infrastructure", "government", "capex", "economy"],
+    "userTypes": ["investor", "professional", "student"],
+    "date": "2025-01-08",
+    "impact": "positive",
+    "sector": "Infrastructure",
+    "summary": "Sources indicate the Union Budget 2025-26 will allocate Rs 11 lakh crore for infrastructure, a 15% increase over last year, focusing on roads, railways, and green energy projects.",
+    "body": "The Finance Ministry is finalizing a record infrastructure outlay of Rs 11 lakh crore for FY26. Key allocations include Rs 3.5 lakh crore for roads, Rs 2.8 lakh crore for railways, and Rs 2 lakh crore for renewable energy. The push aims to sustain GDP growth and create 5 million jobs.",
+    "keyPlayers": ["Nirmala Sitharaman", "Finance Ministry", "NITI Aayog", "L&T", "Adani Group", "NTPC"],
+    "timeline": [
+      { "date": "FY23", "event": "Capex at Rs 7.5 lakh crore" },
+      { "date": "FY24", "event": "Raised to Rs 9.5 lakh crore" },
+      { "date": "FY25", "event": "Rs 10 lakh crore allocated" },
+      { "date": "FY26 (Budget)", "event": "Rs 11 lakh crore proposed — 15% jump" }
+    ],
+    "sentiment": "positive",
+    "aiInsights": {
+      "simplifiedHeadline": "Government to Spend Record Rs 11 Lakh Crore on Building India",
+      "whatDoesThisMean": "The government is doubling down on infrastructure as the engine of growth. This creates a massive multiplier effect — every rupee spent on infrastructure generates Rs 2.5-3 in economic activity.",
+      "whoIsAffected": "Construction companies, cement makers, steel producers directly benefit. Workers in infrastructure projects gain employment. Taxpayers fund this through borrowing.",
+      "shouldICare": "Yes — infrastructure spending affects everything from road quality to job availability to stock market performance of infra companies.",
+      "whatToWatchNext": "Budget presentation on February 1. L&T, Adani, NTPC order books. Fiscal deficit numbers.",
+      "impactAnalysis": {
+        "individuals": "Better roads, faster trains, more power. Job creation in construction.",
+        "businesses": "Massive order opportunities for infra companies. Supply chain improvements.",
+        "economy": "GDP multiplier effect. Reduces logistics costs by 2-3%.",
+        "market": "Strong buy signal for infra, cement, steel stocks."
+      },
+      "keyTakeaways": [
+        "Rs 11 lakh crore infra spend — 15% increase",
+        "Roads: Rs 3.5L cr, Railways: Rs 2.8L cr",
+        "5 million jobs targeted",
+        "Green energy gets Rs 2 lakh crore"
+      ],
+      "contrarian": "India's fiscal deficit is already at 5.1% of GDP. Funding Rs 11 lakh crore capex may require higher borrowing, pushing up bond yields and crowding out private investment."
+    }
+  }
+]
